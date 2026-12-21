@@ -1,0 +1,796 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <script>
+                if (!sessionStorage.getItem("token")) {
+                    window.location.replace("/auth/Login/index.html");
+                }
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JRD Projects</title>
+
+    <!-- Bootstrap + jQuery -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <!-- CSS -->
+    <link href="css/Style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- 🔐 AUTH CHECK (homepage requires login) -->
+    <script>
+                if (!sessionStorage.getItem("token")) {
+                    window.location.replace("/auth/Login/index.html");
+                }
+    </script>
+
+    <div class="page-wrapper"> 
+
+        <div class="language-toolbar">
+
+            <label class="cursor-pointer">
+                <input type="radio" name="lang" value="en"
+                       id="lang-en" class="peer sr-only">
+
+                <span id="label-en" data-i18n="lang_en"
+                      class="inline-block px-4 py-2 rounded-lg
+                     bg-white text-blue-700 border border-blue-500
+                     font-semibold shadow-sm
+                     hover:bg-blue-100
+                     peer-checked:bg-blue-600
+                     peer-checked:text-white
+                     peer-focus-visible:ring-2
+                     peer-focus-visible:ring-blue-400">
+                    English
+                </span>
+            </label>
+
+            <label class="cursor-pointer">
+                <input type="radio" name="lang" value="fr"
+                       id="lang-fr" class="peer sr-only">
+
+                <span id="label-fr" data-i18n="lang_fr"
+                      class="inline-block px-4 py-2 rounded-lg
+                     bg-white text-blue-700 border border-blue-500
+                     font-semibold shadow-sm
+                     hover:bg-blue-100
+                     peer-checked:bg-blue-600
+                     peer-checked:text-white
+                     peer-focus-visible:ring-2
+                     peer-focus-visible:ring-blue-400">
+                    Français
+                </span>
+            </label>
+
+            <label class="cursor-pointer">
+                <input type="radio" name="lang" value="es"
+                       id="lang-es" class="peer sr-only">
+
+                <span id="label-es" data-i18n="lang_es"
+                      class="inline-block px-4 py-2 rounded-lg
+                     bg-white text-blue-700 border border-blue-500
+                     font-semibold shadow-sm
+                     hover:bg-blue-100
+                     peer-checked:bg-blue-600
+                     peer-checked:text-white
+                     peer-focus-visible:ring-2
+                     peer-focus-visible:ring-blue-400">
+                    Español
+                </span>
+            </label>
+        </div>
+
+        <div class="header-wrapper"
+             style="width:100%; margin-top:20px; margin-bottom:20px;">
+
+            <div style="text-align:center;">
+
+                <h1 data-i18n="title"
+                    style="color:black; font-size:30px; font-weight:bold; margin:0;">
+                    Sample Projects of Roger Delisle
+                </h1>
+
+                <div data-i18n="title2"
+                     style="color:black; font-size:18px; font-weight:600; margin-top:8px;">
+                    Senior Full Stack Developer | AI Solutions Architect
+                </div>
+
+            </div>
+
+        </div>
+
+        <p data-i18n="warning"
+           style="text-align:center;color:#555;font-size:12px;font-weight:bold;">
+        </p>
+        <div class="aiba-container">
+            <form class="aiba-form" action="https://aibusinessanalyst-c7bba5cvegeqddf5.westus3-01.azurewebsites.net" target="_blank">
+                <button type="submit"
+                        data-i18n="AIBA"
+                        class="button-primary aiba-button"
+                        onclick="trackClick('AIBusinessAnalyst')">
+                    🤖 AI Business Analyst &amp; Technical Architect Platform
+                </button>
+            </form>
+            <div class="project-description" data-i18n="aiba_description">
+                Generate business requirements, technical specifications,
+                solution architecture, database schemas, SQL scripts,
+                project plans, and exportable reports using AI.
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+
+            <!-- ROW 1 -->
+            <div class="project-row">
+
+                <div class="flex-container space-evenly">
+
+                    <!-- AI Docu Chat 1 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp1" class="help-popup">
+                                This app lets you upload a document or image, and let you ask questions about it.
+                            </div><br />
+                            <form action="https://docuchatpronet-a8hhhtbpgdcdehdv.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn1" type="submit" value="AI Docu Chat" class="button-primary" onclick="trackClick('AI Docu Chat')" />
+                            </form>
+                            <br />
+                            <p class="mt-3">
+                                ASP.NET Core 8 Web API (C#)<br>
+                                SQLite + Entity Framework Core<br>
+                                JWT Authentication<br>
+                                TailwindCSS + JavaScript<br>
+                                Azure App Service<br>
+                                OpenAI GPT‑4o‑mini via REST API<br>
+                                Custom DocumentExtractor<br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/DocuChatProNet/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- Delivery Simulation 2-->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp2" class="help-popup">
+                                An app that simulates and visualizes delivery routes, vehicles, and their operations for testing and analysis.
+
+                            </div><br />
+                            <form action="https://deliverysimwasm-g2h6gpdsfnbmergp.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn2" type="submit" value="Delivery Simulator" class="button-primary" onclick="trackClick('Delivery Simulation')" />
+                            </form>
+                            <p>
+                                <br>
+                                Blazor WebAssembly (.NET 8), C#<br>
+                                JavaScript, TypeScript, HTML, CSS<br>
+                                Google Maps JavaScript API<br>
+                                ASP.NET Core Web API on Azure<br>
+                                Azure DevOps CI/CD<br>
+                                Google Places Autocomplete & Directions<br> <br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/DeliverySimWasm/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- Elevator Simulator 3-->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp3" class="help-popup">
+                                Simulates elevator trips in a tower where you choose a starting floor and a destination and watch the elevators operate.
+                            </div><br />
+                            <form action="https://elevatorsim-hpesaxcdhaeafshg.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn3" type="submit" value="Elevator Simulator" class="button-primary" onclick="trackClick('Elevator Simulator')" />
+                            </form>
+                            <p>
+                                <br>
+                                Blazor WebAssembly (.NET 8)<br>
+                                C#, JavaScript, HTML, CSS<br>
+                                Custom high‑rise elevator logic<br>
+                                Real‑time animation + UI engine<br>
+                                Azure App Service hosting<br>
+                                Azure DevOps CD/CI<br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/ElevatorSim/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- JavaScript Puzzle 4-->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp8" class="help-popup">
+                                A sliding-tile puzzle where you rearrange and flip image pieces to restore the original can picture.
+                            </div><br />
+                            <form action="https://puzzle-javascript-bpdafjbkgxapbsd9.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn8" type="submit" value="JavaScript Puzzle" class="button-primary" onclick="trackClick('JavaScript Puzzle')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET WebForms<br>
+                                HTML5, CSS, JavaScript<br>
+                                jQuery, Bootstrap<br>
+                                Canvas API (2D)<br>
+                                browser localStorage<br>
+                                Image assets (PNG/BMP)<br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/PuzzleJavascript/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- ROW 2 -->
+            <div class="project-row">
+
+                <div class="flex-container space-evenly">
+                    <!-- BCATP AI Helper 5 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+                            <div data-i18n="hlp6" class="help-popup">
+                                Ask anything about Canada’s military bases, aircraft, ships, and historical sites.
+
+                            </div><br />
+                            <form action="https://bcatp-ai-bke2f7h7b9agbba3.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn6" type="submit" value="AI BCATP Atlas" class="button-primary" onclick="trackClick('BCATP AI')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET Core 8 Web API<br>
+                                C# Models + Controllers<br>
+                                Entity Framework Core<br>
+                                SQL Server, OpenAI API<br>
+                                HttpClient-based OpenAI service<br>
+                                Azure DevOps CI/CD<br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BCATP_AI/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- Car Maintenance 6 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp10" class="help-popup">
+                                A car maintenance management app that handles customer records, vehicle details, maintenance history, and creates service tickets with costs and work types.
+                            </div><br />
+                            <form action="https://carmaint-a2d4ghcxezd5ctfy.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn10" type="submit" value="CarMaintenance" class="button-primary" onclick="trackClick('CarMaintenance')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET MVC 5 on .NET Framework 4.8<br>
+                                Razor Views, C#<br>
+                                Entity Framework 6<br>
+                                SQL Server<br>
+                                JavaScript / jQuery<br>
+                                Azure App Service (Windows)<br>
+                                Azure DevOps CI/CD<br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/CarMaint/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- React  Project 7 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp7" class="help-popup">
+                                Provides a web interface for accessing multiple military site datasets (Bcatp, Navy, Dewline, etc.).
+                            </div><br />
+                            <form action="https://bcatpreact-awbefvcjgkd8f8a3.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn7" type="submit" value="React Project" class="button-primary" onclick="trackClick('React')" />
+                            </form>
+                            <p>
+                                <br>
+                                TypeScript, JavaScript, C#, CSS<br>
+                                HTML, Shell<br>
+                                Bootstrap<br>
+                                Azure SQL DB<br>
+                                Azure DevOps CD/CI<br><br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BCATPReact/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Python Project 8 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp9" class="help-popup">
+                                A web application for managing and searching multiple historical military datasets.
+                            </div><br />
+                            <form action="https://bcatp-python-gxepcqa3d5crbchn.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn9" type="submit" value="Python Project" class="button-primary" onclick="trackClick('Python Project')" />
+                            </form>
+                            <p>
+                                <br>
+                                Python (Flask)<br>
+                                HTML, CSS, JavaScript<br>
+                                Jinja templates<br>
+                                SQLite<br>
+                                Azure App Service<br>
+                                Azure DevOps CD/CI<br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BCATP_Python/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 3 -->
+
+            <div class="project-row">
+
+                <div class="flex-container space-evenly">
+
+                    <!-- Angular Project 9 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp5" class="help-popup">
+                                Provides CRUD access and interactive UI tools for multiple military site datasets (BCATP, Navy, DEW Line, etc.).
+                            </div><br />
+                            <form action="https://bcatp-angular-ajhaewb5a7aaf3fy.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn5" type="submit" value="Angular Project" class="button-primary" onclick="trackClick('Angular')" />
+                            </form>
+                            <p>
+                                <br>
+                                TypeScript, C#, HTML, CSS<br>
+                                JavaScript, Bootstrap<br>
+                                Azure SQL DB<br>
+                                Google agm-map<br>
+                                Azure DevOps CD/CI<br><br>
+                            </p><br />
+                            <form action="https://github.com/RogerDelisle2410/BCATPAngular/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                    <!-- BCATP ArcGIS 10 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp13" class="help-popup">
+                                Provides a web interface for accessing multiple military site datasets (Bcatp, Navy, Dewline, etc.).
+                            </div><br />
+                            <form action="https://bcatparcgis-c4a2eehdeecja2bg.canadaeast-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn13" type="submit" value="BCATPArcGIS" class="button-primary" onclick="trackClick('BCATPArcGIS')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET 8 ASP.NET Core Razor<br>
+                                C#, Razor/HTML, CSS, and JavaScript<br>
+                                ArcGIS Maps SDK for JavaScript 4.34<br>
+                                Bootstrap, jQuery, and ASP.NET Core<br>
+                                Azure DevOps Git Repository<br>
+                                Azure DevOps CD/CI<br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BCATPArcGIS/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- BCATP MVC 11 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp12" class="help-popup">
+                                Provides a web interface for accessing multiple military site datasets (Bcatp, Navy, Dewline, etc.).
+                            </div><br />
+                            <form action="https://bcatp-mvc-bhg2adbhhechbsfx.canadaeast-01.azurewebsites.net" target="_blank">
+                                <input data-i18n="btn12" type="submit" value="BCATP MVC" class="button-primary" onclick="trackClick('BCATPMVC')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET MVC Web Forms, C#<br>
+                                Bootstrap, jQuery<br>
+                                Azure DevOps CD/CI<br>
+                                HTML/CSS<br><br><br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BCATPMVCMaintenance/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Subway Simulator 12 -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp4" class="help-popup">
+                                Simulates subway system operations — modeling trains, stations, routes, and schedules in an interactive simulation.
+                            </div><br />
+                            <form action="https://subwaysim-hchdevbjc3fqbpbf.canadaeast-01.azurewebsites.net" target="_blank">
+                                <input data-i18n="btn4" type="submit" value="Subway Simulator" class="button-primary" onclick="trackClick('Subway Simulator')" />
+                            </form>
+                            <p>
+                                <br>
+                                Blazor WebAssembly (.NET 8)<br>
+                                C#, JavaScript, HTML, CSS<br>
+                                Custom map rendering + geometry engine<br>
+                                Train movement, dwell time, accel. logic<br>
+                                Azure App Service hosting<br>
+                                Real‑time simulation with JS interop<br>
+                                Azure DevOps CD/CI
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/SubwaySim/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 4 -->
+
+            <div class="project-row">
+
+                <div class="flex-container space-evenly">
+                    <!-- BattleShips 13  -->
+                    <div class="project-card">
+                        <div class="panel">
+                            <button class="help-icon" type="button" onclick="toggleHelp(this)">
+                                ?
+                            </button>
+
+                            <div data-i18n="hlp11" class="help-popup">
+                                A two-player, space-themed Battleship game where players take turns firing at each other's hidden grids to locate and destroy spaceships.
+                            </div><br />
+                            <form action="https://battleships-awegbgdeerguffhp.canadacentral-01.azurewebsites.net/" target="_blank">
+                                <input data-i18n="btn11" type="submit" value="BattleShips" class="button-primary" onclick="trackClick('BattleShips')" />
+                            </form>
+                            <p>
+                                <br>
+                                ASP.NET Web Forms, C#<br>
+                                Bootstrap, jQuery<br>
+                                HTML/CSS<br><br><br><br><br>
+                            </p>
+                            <form action="https://github.com/RogerDelisle2410/BattleShips/" target="_blank">
+                                <input type="submit" value="Github" class="button-primary2" />
+                            </form>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+                let currentTranslations = {};
+
+                async function loadLanguage(lang) {
+                    try {
+                        const res = await fetch(`/Lang/${lang}.json`);
+                        currentTranslations = await res.json();
+
+                        applyTranslations();
+                    } catch (err) {
+                        console.error("Translation load failed:", err);
+                    }
+                }
+
+                function applyTranslations() {
+
+                    // ---------------------------
+                    // TEXT + BUTTONS (data-i18n)
+                    // ---------------------------
+                    document.querySelectorAll("[data-i18n]").forEach(el => {
+                        const key = el.getAttribute("data-i18n");
+                        const translated = currentTranslations[key];
+                        if (!translated) return;
+
+                        // Buttons and submit inputs
+                        if (el.tagName === "INPUT") {
+                            const type = el.type.toLowerCase();
+                            if (type === "submit" || type === "button") {
+                                el.value = translated;
+                                return;
+                            }
+                        }
+
+                        // Default: textContent
+                        el.textContent = translated;
+                    });
+
+                    // ---------------------------
+                    // PLACEHOLDER (data-i18n-placeholder)
+                    // ---------------------------
+                    document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+                        const key = el.getAttribute("data-i18n-placeholder");
+                        const translated = currentTranslations[key];
+                        if (translated) el.placeholder = translated;
+                    });
+
+                    // ---------------------------
+                    // TITLE (data-i18n-title)
+                    // ---------------------------
+                    document.querySelectorAll("[data-i18n-title]").forEach(el => {
+                        const key = el.getAttribute("data-i18n-title");
+                        const translated = currentTranslations[key];
+                        if (translated) el.title = translated;
+                    });
+
+                    // ---------------------------
+                    // ARIA LABEL (data-i18n-aria)
+                    // ---------------------------
+                    document.querySelectorAll("[data-i18n-aria]").forEach(el => {
+                        const key = el.getAttribute("data-i18n-aria");
+                        const translated = currentTranslations[key];
+                        if (translated) el.setAttribute("aria-label", translated);
+                    });
+                }
+
+                // ---------------------------
+                // LANGUAGE LABELS (radio text)
+                // ---------------------------
+                function updateLanguageLabels(lang) {
+                    const map = {
+                        en: { en: "English", fr: "French", es: "Spanish" },
+                        fr: { en: "Anglais", fr: "Français", es: "Espagnol" },
+                        es: { en: "Inglés", fr: "Francés", es: "Español" }
+                    };
+
+                    document.getElementById("label-en").textContent = map[lang].en;
+                    document.getElementById("label-fr").textContent = map[lang].fr;
+                    document.getElementById("label-es").textContent = map[lang].es;
+                }
+
+                // ---------------------------
+                // INITIALIZATION
+                // ---------------------------
+                window.onload = () => {
+                    /*const lang = localStorage.getItem("lang") || "en";*/
+                    //localStorage.setItem("lang", "en");
+                    //let lang = "en";
+                    let lang = localStorage.getItem("lang") || "en";
+
+                    // Set radio button
+                    const rb = document.getElementById("lang-" + lang);
+                    if (rb) rb.checked = true;
+
+                    updateLanguageLabels(lang);
+                    // loadLanguage(lang);
+
+                    // Radio button handler
+                    document.querySelectorAll("input[name='lang']").forEach(rb => {
+                        rb.addEventListener("change", () => {
+                            const selected = rb.value;
+                            localStorage.setItem("lang", selected);
+
+                            updateLanguageLabels(selected);
+                            //   loadLanguage(selected);
+
+                            console.log("Language switched to:", selected);
+                        });
+                    });
+                };
+    </script>
+
+    <script>
+                console.log("SCRIPT VERSION: 2026-06-25-1");
+
+                document.addEventListener("DOMContentLoaded", async () => {
+                    try {
+                        const token = sessionStorage.getItem("token");
+                        const email = sessionStorage.getItem("userEmail");
+
+                        // ⭐ If user is not logged in, DO NOT call /visit
+                        if (!token || !email) {
+                            console.warn("User not logged in — skipping visit logging");
+                            return;
+                        }
+
+                        const headers = {
+                            "Content-Type": "application/json",
+                            "Authorization": "Bearer " + token
+                        };
+
+                        const res = await fetch("/api/visitor/visit", {
+                            method: "POST",
+                            headers: headers,
+                            body: JSON.stringify({ email })
+                        });
+
+                        const responseText = await res.text();
+                        if (!res.ok) {
+                            throw new Error(`Visit request failed (${res.status}): ${responseText}`);
+                        }
+
+                        const data = JSON.parse(responseText);
+                        if (data.visitorId) {
+                            console.log("NEW visitorId:", data.visitorId);
+                            sessionStorage.setItem("visitorId", String(data.visitorId));
+                            if (data.emailNotificationSent === false) {
+                                console.warn("Visit was recorded, but the email notification failed on the server");
+                            }
+                        } else {
+                            console.warn("Visit endpoint returned no visitorId");
+                        }
+                    }
+                    catch (e) {
+                        console.warn("Visit logging failed", e);
+                    }
+                });
+
+
+                async function trackClick(projectName) {
+                    const visitorId = sessionStorage.getItem("visitorId");
+
+                    if (!visitorId) {
+                        console.warn("Project click not logged: visitorId is missing from sessionStorage");
+                        return;
+                    }
+
+                    const token = sessionStorage.getItem("token");
+                    const headers = {
+                        "Content-Type": "application/json"
+                    };
+
+                    if (token) {
+                        headers["Authorization"] = "Bearer " + token;
+                    }
+
+                    try {
+                        const response = await fetch("/api/visitor/logClick", {
+                            method: "POST",
+                            headers: headers,
+                            body: JSON.stringify({
+                                visitorId: Number(visitorId),
+                                project: projectName
+                            })
+                        });
+
+                        if (!response.ok) {
+                            const message = await response.text();
+                            throw new Error(`Click logging failed (${response.status}): ${message}`);
+                        }
+                    } catch (error) {
+                        console.error("Project click could not be logged:", error);
+                    }
+                }
+    </script>
+
+
+
+    <script>
+                function toggleHelp(btn) {
+                    const panel = btn.closest('.panel');
+                    const popup = panel.querySelector('.help-popup');
+                    const isVisible = popup.style.display === 'block';
+
+                    // hide all other popups
+                    document.querySelectorAll('.help-popup').forEach(p => p.style.display = 'none');
+
+                    // toggle this one
+                    popup.style.display = isVisible ? 'none' : 'block';
+                }
+
+                // optional: click outside to close
+                document.addEventListener('click', function (e) {
+                    if (!e.target.closest('.panel')) {
+                        document.querySelectorAll('.help-popup').forEach(p => p.style.display = 'none');
+                    }
+                });
+    </script>
+
+
+    <footer class="rd-footer">
+        <div class="rd-footer-content">
+
+            <div class="rd-footer-left">
+                <div data-i18n="contact" class="rd-footer-title">Contact</div>
+                <div class="rd-footer-item">
+                    📧 <a href="mailto:JRD.Consulting@hotmail.com">JRD.Consulting@hotmail.com</a>
+                </div>
+                <div class="rd-footer-item">
+                    📞 <a href="tel:4037105817">(403) 710‑5817</a>
+                </div>
+            </div>
+
+            <div class="rd-footer-right">
+
+                <a style="margin-right: 10px;" class="rd-footer-icon"
+                   href="https://www.linkedin.com/in/rogerdelisle/"
+                   target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                         width="22" height="22"
+                         viewBox="0 0 24 24"
+                         fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5
+                     5v14c0 2.761 2.239 5 5 5h14c2.761
+                     0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11
+                     19h-3v-10h3v10zm-1.5-11.268c-.966
+                     0-1.75-.79-1.75-1.764s.784-1.764
+                     1.75-1.764 1.75.79 1.75
+                     1.764-.784 1.764-1.75
+                     1.764zm13.5 11.268h-3v-5.604c0-1.337-.027-3.059-1.865-3.059-1.865
+                     0-2.151 1.459-2.151 2.968v5.695h-3v-10h2.881v1.367h.041c.401-.761
+                     1.379-1.562 2.838-1.562 3.034 0 3.594 2.017
+                     3.594 4.639v5.556z" />
+                    </svg>
+                </a>
+                <a class="rd-footer-button"
+                   href="/Assets/Resume/ResumeRogerDelisle.docx"
+                   target="_blank">
+                    📄 Download Resume
+                </a>
+                <a class="rd-footer-button"
+                   href="/Assets/Resume/CVRogerDelisle.docx"
+                   target="_blank">
+                    📄 Télécharger le CV
+                </a> 
+            </div>
+        </div>
+
+        <div data-i18n="allright" class="rd-footer-bottom">
+            © 2026 Roger J. Delisle — All Rights Reserved
+        </div>
+    </footer>
+
+    <script type="module">
+                import { initLanguage, translations } from "/js/language.js";
+
+                initLanguage();              // 1. read saved lang
+                window.currentTranslations = translations;  // 2. expose translations
+    </script>
+
+</body>
+</html>
