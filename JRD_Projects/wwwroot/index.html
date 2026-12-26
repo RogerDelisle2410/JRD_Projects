@@ -28,7 +28,7 @@
                 }
     </script>
 
-    <div class="page-wrapper"> 
+    <div class="page-wrapper">
 
         <div class="language-toolbar">
 
@@ -122,6 +122,31 @@
             </div>
         </div>
 
+        <!-- Featured Project: CodeGuardian -->
+        <div class="aiba-container">
+            <form class="aiba-form"
+                  action="https://codeguardian-gsgcfxbkhqc7bgec.westus3-01.azurewebsites.net"
+                  target="_blank">
+
+                <button type="submit"
+                        data-i18n="codeguardian_title"
+                        class="button-primary aiba-button"
+                        onclick="trackClick('CodeGuardian')">
+                    🛡️ CodeGuardian - AI Code Security & Architecture Analysis
+                </button>
+            </form>
+
+            <div class="project-description"
+                 data-i18n="codeguardian_description">
+                Analyze C# projects using Roslyn and AI to detect potential
+                hardcoded secrets, visualize dependencies, generate
+                evidence-based architecture findings, and compare code changes.
+                Includes privacy-conscious AI reviews, automated regression
+                tests, and Azure DevOps CI/CD.
+            </div>
+        </div>
+
+        
         <!-- MAIN CONTENT -->
         <div class="main-content">
 
@@ -596,32 +621,32 @@
                 // ---------------------------
                 // INITIALIZATION
                 // ---------------------------
-                window.onload = () => {
-                    /*const lang = localStorage.getItem("lang") || "en";*/
-                    //localStorage.setItem("lang", "en");
-                    //let lang = "en";
-                    let lang = localStorage.getItem("lang") || "en";
+                //window.onload = () => {
+                //    /*const lang = localStorage.getItem("lang") || "en";*/
+                //    //localStorage.setItem("lang", "en");
+                //    //let lang = "en";
+                //    let lang = localStorage.getItem("lang") || "en";
 
-                    // Set radio button
-                    const rb = document.getElementById("lang-" + lang);
-                    if (rb) rb.checked = true;
+                //    // Set radio button
+                //    const rb = document.getElementById("lang-" + lang);
+                //    if (rb) rb.checked = true;
 
-                    updateLanguageLabels(lang);
-                    // loadLanguage(lang);
+                //    updateLanguageLabels(lang);
+                //    // loadLanguage(lang);
 
-                    // Radio button handler
-                    document.querySelectorAll("input[name='lang']").forEach(rb => {
-                        rb.addEventListener("change", () => {
-                            const selected = rb.value;
-                            localStorage.setItem("lang", selected);
+                //    // Radio button handler
+                //    document.querySelectorAll("input[name='lang']").forEach(rb => {
+                //        rb.addEventListener("change", () => {
+                //            const selected = rb.value;
+                //            localStorage.setItem("lang", selected);
 
-                            updateLanguageLabels(selected);
-                            //   loadLanguage(selected);
+                //            updateLanguageLabels(selected);
+                //            //   loadLanguage(selected);
 
-                            console.log("Language switched to:", selected);
-                        });
-                    });
-                };
+                //            console.log("Language switched to:", selected);
+                //        });
+                //    });
+                //};
     </script>
 
     <script>
