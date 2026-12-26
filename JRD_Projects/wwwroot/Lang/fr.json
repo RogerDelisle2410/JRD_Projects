@@ -56,5 +56,7 @@
   "contact": "Contact",
   "resume": "📄 Télécharger le CV",
   "allright": "© 2026 Roger J. Delisle — Tous droits réservés",
-  "aiba_description": "Générez des exigences métier, des spécifications techniques, une architecture de solution, des schémas de base de données, des scripts SQL, des plans de projet et des rapports exportables grâce à l'intelligence artificielle."
+  "aiba_description": "Générez des exigences métier, des spécifications techniques, une architecture de solution, des schémas de base de données, des scripts SQL, des plans de projet et des rapports exportables grâce à l'intelligence artificielle.",
+  "codeguardian_title": "🛡️ CodeGuardian | Analyse de sécurité et d'architecture du code par IA",
+  "codeguardian_description": "Analysez des projets C# avec Roslyn et l'IA pour détecter les secrets potentiellement codés en dur, visualiser les dépendances, générer des constats d'architecture fondés sur des preuves et comparer les modifications du code. Comprend des analyses IA soucieuses de la confidentialité, des tests automatisés et un pipeline CI/CD Azure DevOps." 
 }

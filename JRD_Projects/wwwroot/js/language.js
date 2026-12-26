@@ -68,12 +68,12 @@ export function updateLanguageLabels(lang) {
 
 // Save language
 export function setLang(lang) {
-    localStorage.setItem("lang", lang);
+    sessionStorage.setItem("lang", lang);
 }
 
 // Read language
 export function getLang() {
-    return localStorage.getItem("lang") || "en";
+    return sessionStorage.getItem("lang") || "en";
 }
 
 // Sync radio buttons
@@ -97,10 +97,10 @@ export function attachLanguageEvents() {
 
 // Initialize language system
 export function initLanguage() {
-    const lang = getLang();      // read saved language
-    syncRadioButtons();          // update radio buttons
-    updateLanguageLabels(lang);  // update English / Français / Español
-    loadLanguage(lang);          // load JSON
-    attachLanguageEvents();      // attach radio listeners
-}
+    const lang = getLang();
 
+    syncRadioButtons();
+    updateLanguageLabels(lang);
+    loadLanguage(lang);
+    attachLanguageEvents();
+}
