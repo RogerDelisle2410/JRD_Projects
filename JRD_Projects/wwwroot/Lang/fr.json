@@ -58,5 +58,8 @@
   "allright": "© 2026 Roger J. Delisle — Tous droits réservés",
   "aiba_description": "Générez des exigences métier, des spécifications techniques, une architecture de solution, des schémas de base de données, des scripts SQL, des plans de projet et des rapports exportables grâce à l'intelligence artificielle.",
   "codeguardian_title": "🛡️ CodeGuardian | Analyse de sécurité et d'architecture du code par IA",
-  "codeguardian_description": "Analysez des projets C# avec Roslyn et l'IA pour détecter les secrets potentiellement codés en dur, visualiser les dépendances, générer des constats d'architecture fondés sur des preuves et comparer les modifications du code. Comprend des analyses IA soucieuses de la confidentialité, des tests automatisés et un pipeline CI/CD Azure DevOps." 
+  "codeguardian_description": "Analysez des projets C# avec Roslyn et l'IA pour détecter les secrets potentiellement codés en dur, visualiser les dépendances, générer des constats d'architecture fondés sur des preuves et comparer les modifications du code. Comprend des analyses IA soucieuses de la confidentialité, des tests automatisés et un pipeline CI/CD Azure DevOps.",
+
+  "flowpilot_title": "🚀 FlowPilot AI | Plateforme d’automatisation des flux de travail",
+  "flowpilot_description": "Plateforme complète de gestion des flux de travail développée avec ASP.NET Core 8, React, TypeScript, SQL et Microsoft Azure. Comprend l’exécution des flux de travail, les approbations, les nouvelles tentatives, les journaux d’audit, les analyses d’exécution, la sécurité basée sur les rôles et la prise en charge de l’anglais, du français et de l’espagnol. Connexion Microsoft requise."
 }

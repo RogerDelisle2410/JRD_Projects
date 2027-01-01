@@ -3,7 +3,9 @@
 // Load JSON file and store translations
 export async function loadLanguage(lang) {
     try {
-        const res = await fetch(`/Lang/${lang}.json`);
+        const res = await fetch(`/Lang/${lang}.json`, {
+            cache: "no-store"
+        });
         translations = await res.json();
         applyTranslations();
     } catch (err) {

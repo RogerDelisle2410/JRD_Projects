@@ -59,5 +59,8 @@
   "allright": "© 2026 Roger J. Delisle — All Rights Reserved",
   "aiba_description": "Generate business requirements, technical specifications, solution architecture, database schemas, SQL scripts, project plans, and exportable reports using AI.",
   "codeguardian_title": "🛡️ CodeGuardian | AI Code Security & Architecture Analysis",
-  "codeguardian_description": "Analyze C# projects using Roslyn and AI to detect potential hardcoded secrets, visualize dependencies, generate evidence-based architecture findings, and compare code changes. Includes privacy-conscious AI reviews, automated regression tests, and Azure DevOps CI/CD." 
+  "codeguardian_description": "Analyze C# projects using Roslyn and AI to detect potential hardcoded secrets, visualize dependencies, generate evidence-based architecture findings, and compare code changes. Includes privacy-conscious AI reviews, automated regression tests, and Azure DevOps CI/CD.",
+
+  "flowpilot_title": "🚀 FlowPilot AI | Workflow Automation Platform",
+  "flowpilot_description": "Full-stack workflow management platform built with ASP.NET Core 8, React, TypeScript, SQL, and Microsoft Azure. Features workflow execution, approvals, retries, audit logging, execution analytics, role-based security, and English, French, and Spanish support. Microsoft sign-in required."
 }
